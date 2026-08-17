@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tela de login moderna, avançada e responsiva.">
+    <title>Login</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="background" aria-hidden="true">
+        <div class="blob blob--one"></div>
+        <div class="blob blob--two"></div>
+    </div>
+
+    <main class="login-container">
+        <section class="hero">
+            <div class="logo">
+                <div class="logo__icon">L</div>
+                <span class="logo__text">ogin</span>
+            </div>
+
+            <div class="hero__content">
+                <span class="hero__badge">Área segura</span>
+
+                <h1 class="hero__title">
+                    Bem-vindo de <strong>volta.</strong>
+                </h1>
+
+                <p class="hero__description">
+                    Acesse sua conta para continuar seus projetos,
+                    acompanhar suas atividades e explorar todos os
+                    recursos disponíveis.
+                </p>
+            </div>
+
+            <div class="features">
+                <div class="feature">
+                    <span class="feature__icon">✓</span>
+                    <span>Seguro</span>
+                </div>
+
+                <div class="feature">
+                    <span class="feature__icon">✓</span>
+                    <span>Rápido</span>
+                </div>
+
+                <div class="feature">
+                    <span class="feature__icon">✓</span>
+                    <span>Responsivo</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <div class="form-wrapper">
+                <header class="form-header">
+                    <h2 class="form-header__title">Entrar na conta</h2>
+
+                    <p class="form-header__description">
+                        Ainda não possui uma conta?
+                        <a href="#" class="link">Criar conta</a>
+                    </p>
+                </header>
+
+                <div id="message" class="message" role="alert"></div>
+
+                <form id="loginForm" class="login-form">
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+
+                        <div class="input-wrapper">
+                            <span class="input-icon" aria-hidden="true">✉</span>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="seuemail@exemplo.com"
+                                autocomplete="email"
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Senha</label>
+
+                        <div class="input-wrapper">
+                            <span class="input-icon" aria-hidden="true">🔒</span>
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Digite sua senha"
+                                autocomplete="current-password"
+                                minlength="6"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                id="togglePassword"
+                                aria-label="Mostrar senha"
+                            >
+                                ◉
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember">
+                            <input type="checkbox" name="remember">
+                            <span>Lembrar de mim</span>
+                        </label>
+
+                        <a href="#" class="link forgot">
+                            Esqueci minha senha
+                        </a>
+                    </div>
+
+                    <button type="submit" class="login-button" id="loginButton">
+                        Entrar
+                    </button>
+                </form>
+
+                <div class="divider">
+                    <span>ou continue com</span>
+                </div>
+
+                <div class="social-buttons">
+                    <button type="button" class="social-button">
+                        ◉ &nbsp; Google
+                    </button>
+
+                    <button type="button" class="social-button">
+                        ◇ &nbsp; GitHub
+                    </button>
+                </div>
+
+                <p class="security-note">
+                    Seus dados estão protegidos e criptografados.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
